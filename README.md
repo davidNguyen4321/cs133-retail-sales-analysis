@@ -4,7 +4,7 @@ AUTHORS: DAVID NGUYEN
 DATASET: Retail Sales Dataset  
 SOURCE: https://www.kaggle.com/datasets/danielsowah123/retail-sales-dataset  
   
-This is an amateur data analysis and visualization project to practice using Python and its relevant data analysis libraries. In business, sales reports and figures are highly important to make and gauge business decision. This project aims to create reports based on realistic data to help guide those decisions. The project will analye data to find clear trends in profitability and predict the value of investing in certain products. It will illustrate the report visually to highlight crucial information in an easily-digestible manner. This project will help businesses make informed decisions to catch unprofitable ventures and make sound investments on strong products.  
+This is an amateur data analysis and visualization project to practice using Python and its relevant data analysis libraries. In business, sales reports and figures are highly important to make and gauge business decision. This project aims to create reports based on realistic data to help guide those decisions. The project will analyze data to find clear trends in profitability and predict the value of investing in certain products. It will illustrate the report visually to highlight crucial information in an easily-digestible manner. This project will help businesses make informed decisions to catch unprofitable ventures and make sound investments on strong products.  
   
 ## PROJECT OUTLINE  
   
